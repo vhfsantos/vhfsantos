@@ -1,1 +1,1 @@
-![](https://api.githubtrends.io/user/svg/vhfsantos/langs?time_range=one_year&include_private=True&loc_metric=changed&theme=classic)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=vhfsantos&hide_title=true&show_icons=true&include_all_commits=true&theme=buefy)](https://github-stats-extended.vercel.app/api?username=vhfsantos&hide_title=true&show_icons=true&include_all_commits=true&theme=buefy)
